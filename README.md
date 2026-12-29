@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="download.jpg" alt="Pixel Fight" width="600" />
+  <img src="download.jpg" alt="Pixel Fight" width="400" />
 </p>
 
 <h2 align="center">Hi 👋, I'm Hafis 17yo</h2>
