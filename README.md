@@ -1,5 +1,5 @@
-<p>
- <h1 align="center">Coding Sampe Jadi Tuhan</h1>
+<p align="center">
+  <img src="download.jpg" alt="Pixel Fight" width="600" />
 </p>
 
 <h2 align="center">Hi 👋, I'm Hafis 17yo</h2>
