@@ -1,4 +1,4 @@
-<p align="center">
+<p>
  <h1 align="center">Coding Sampe Jadi Tuhan</h1>
 </p>
 
