@@ -1,5 +1,5 @@
 <p align="center">
- <h1>Coding Sampe Jadi Tuhan</h1>
+ <h1 align="center">Coding Sampe Jadi Tuhan</h1>
 </p>
 
 <h2 align="center">Hi 👋, I'm Hafis 17yo</h2>
