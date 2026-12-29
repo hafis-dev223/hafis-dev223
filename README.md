@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="download.jpg" alt="banner" width="100%" />
+ <h1>Coding Sampe Jadi Tuhan</h1>
 </p>
 
 <h2 align="center">Hi 👋, I'm Hafis 17yo</h2>
